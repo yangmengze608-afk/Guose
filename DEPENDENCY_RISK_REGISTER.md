@@ -1,5 +1,15 @@
 # Dependency risk register
 
+## 2026-12-20 targeted Vite maintenance
+
+- [Vite advisory GHSA-p4f5-76q4-ffq7](https://github.com/advisories/GHSA-p4f5-76q4-ffq7): root Vitest transitive Vite moves from 8.3.0 to 8.3.7; the owned demo's direct Vite moves from 7.3.7 to 7.3.8. Root still does not declare Vite directly. Install-time `npm ls vite` confirmed both updated resolutions.
+- The owned demo's existing loopback binding is unchanged. This dependency patch widens neither execution scope nor network exposure, and is not a production clearance.
+- The current root production-only audit has a separate pre-existing `cross-spawn` finding (7.0.6, used by Execa; remediation and Windows validation are separate). The demo production-only audit returned zero findings. Historical 2026-11-01 counts below are not current evidence.
+- This change fixes the named Vite advisory only. Do not infer every dependency is clear, publish a new release, or extend testing to third-party repositories.
+
+---
+
+
 ## 2026-11-01 detailed re-triage and production Zod patch
 
 Evidence: [pre-fix four-scope audit](https://github.com/yangmengze608-afk/Guose/actions/runs/41258569238), [post-fix four-scope audit](https://github.com/yangmengze608-afk/Guose/actions/runs/41258832823), [post-fix full CI](https://github.com/yangmengze608-afk/Guose/actions/runs/41258832784), [GHSA-mrhx-c7xc-m3w5](https://github.com/advisories/GHSA-mrhx-c7xc-m3w5). Audit JSON artifacts are retained by the workflow for 14 days; this dated register is the durable summary.
