@@ -29,6 +29,34 @@ The separate P2 executor result is smaller: **39 approved operations, 4 APPLIED,
 materialize. This is a boundary, not a statistical safety percentage.
 [Capabilities](CURRENT_CAPABILITIES.md) · [Validation](docs/VALIDATION.md)
 
+## Research direction — contemporary Chinese visual design (December 2026)
+
+In parallel with the approval-first frontend transformation tool, Guose is
+researching how to express Chinese visual aesthetics in modern software.
+Traditional objects are cultural references, not ground-truth labels for
+contemporary UI preferences. A style that is recognizable is not necessarily
+attractive or suitable for a particular product.
+
+The research keeps the color library, color families and curated palettes
+independent of twelve composition strategies (eleven defined methods and free
+composition). It then evaluates color-role assignments and non-color cues.
+
+| Research milestone | Current evidence |
+| --- | --- |
+| V3 — color library and methods | 45 color pools × 12 methods; 540 isolated ProjectHub web variants and state-logic checks. Visual acceptance and native integration remain unverified. |
+| V4 — cultural composition | 39 documented museum images and reproducible feature extraction. Adding spatial features did not improve overall artifact classification over color alone; artifact classification does not establish UI aesthetic quality. |
+| V5 — modern perception | 20 public contemporary-design/control source references (not an annotated or licensed training corpus); 16 isolated UI stimuli crossing two palettes, two color-role assignments, two heading styles and two interfaces. Offline blind-rating and analysis tools; eight analysis unit tests and simulated interaction-state tests passed. Browser end-to-end validation and human responses are pending. |
+
+V5 measures Chinese-style recognition, visual liking and modern software fit
+separately. Its next gate is to test whether color roles improve recognition
+without a non-color style cue and replicate on another interface, without
+sacrificing liking or fit. A lightweight preference model is a future
+possibility, **not a trained or validated model today**.
+
+These are separate research artifacts, not features merged into this checkout.
+The v0.1 execution scope, human-approval gate, and production-use limitations
+below are unchanged.
+
 ## Quick start — source checkout, not an npm release
 
 Use Node **24**, npm and Git. Clone or download the public source repository first.
